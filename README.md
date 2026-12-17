@@ -1,4 +1,4 @@
-# Домашнее задание 1.4. Сетевое взаимодействие в Kubernetes
+# Домашнее задание "Сетевое взаимодействие в Kubernetes" - Юртаева Софья Вячеславовна
 
 [Условия задания](https://github.com/netology-code/kuber-homeworks/blob/shkuber-16/1.4/1.4.md)
 
